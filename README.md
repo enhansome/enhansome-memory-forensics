@@ -43,7 +43,7 @@ Introduce commercial and open source tools for memory acquisition.
 
 #### Hardware
 
-* [PCILeech](https://github.com/ufrisk/pcileech) ⭐ 8,016 | 🐛 10 | 🌐 C | 📅 2026-10-05 - Uses PCIe hardware devices to read and write target system memory. This is achieved by using DMA over PCIe. No drivers are needed on the target system.
+* [PCILeech](https://github.com/ufrisk/pcileech) ⭐ 8,018 | 🐛 10 | 🌐 C | 📅 2026-10-05 - Uses PCIe hardware devices to read and write target system memory. This is achieved by using DMA over PCIe. No drivers are needed on the target system.
 
 #### Misc
 
@@ -63,7 +63,7 @@ Introduce commercial and open source tools for memory analysis.
 * [Volatility](https://github.com/volatilityfoundation/volatility) ⚠️ Archived - The Volatility Framework is a completely open collection of tools,
   implemented in Python under the GNU General Public License, for the
   extraction of digital artifacts from volatile memory (RAM) samples. (***Deprecated*** in favor of Volatility3 since the 2025 parity release)
-* [Volatility3](https://github.com/volatilityfoundation/volatility3) ⭐ 4,639 | 🐛 184 | 🌐 Python | 📅 2026-11-22 - Volatility is the world's most widely used framework for extracting digital artifacts from volatile memory (RAM) samples.
+* [Volatility3](https://github.com/volatilityfoundation/volatility3) ⭐ 4,640 | 🐛 185 | 🌐 Python | 📅 2026-11-22 - Volatility is the world's most widely used framework for extracting digital artifacts from volatile memory (RAM) samples.
 * [MemProcFS](https://github.com/ufrisk/MemProcFS) ⭐ 4,434 | 🐛 14 | 🌐 C | 📅 2026-11-23 - The Memory Process File System (MemProcFS) is an easy and convenient way of viewing physical memory as files in a virtual file system.
 * [Rekall](https://github.com/google/rekall) ⚠️ Archived - A new branch within the Volatility project was created to explore how to make the code base more modular, improve performance, and increase usability. (***Deprecated***)
 * [memflow](https://github.com/memflow/memflow) ⭐ 1,119 | 🐛 51 | 🌐 Rust | 📅 2026-04-24 - Rust framework for physical memory introspection that reads from memory dumps, live VMs and DMA hardware through pluggable connectors.
@@ -326,7 +326,7 @@ Introduce commercial and open source tools for memory analysis.
 ## Datasets
 
 * [Volatility Memory Samples](https://github.com/volatilityfoundation/volatility/wiki/Memory-Samples) ⚠️ Archived - Index of public Windows, Linux, macOS and Android memory images.
-* [MemLabs](https://github.com/stuxnet999/MemLabs) ⭐ 1,943 | 🐛 0 | 🌐 Shell | 📅 2021-03-08
+* [MemLabs](https://github.com/stuxnet999/MemLabs) ⭐ 1,944 | 🐛 0 | 🌐 Shell | 📅 2021-03-08
 * [Digital Corpora](https://downloads.digitalcorpora.org/corpora/scenarios/2009-m57-patents/ram/) - Daily RAM images from the M57-Patents scenario.
 * [NIST](https://cfreds.nist.gov/mem/memory-images.rar)
 * [The Art of Memory Forensics](https://www.memoryanalysis.net/amf)
@@ -366,4 +366,4 @@ We welcome any contribution to the extent that Code of Conduct and the License c
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
